@@ -1,9 +1,9 @@
 const mongoose = require("mongoose");
 
-const schema = new mongoose.Schema({
+const OrderSchema = new mongoose.Schema({
     userId: String,
     products: Array,
-    amount: Number
+    total: Number
 });
 
-module.exports = mongoose.model("Order", schema);
+module.exports = mongoose.model("Order", OrderSchema);
